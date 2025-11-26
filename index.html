@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Document</title>
+		<link rel="stylesheet" href="style.css" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Antonio:wght@100..700&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=League+Spartan:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+			rel="stylesheet"
+		/>
+	</head>
+	<body>
+		<main>
+			<div class="resultat">
+				<h1>resultat :<span id="reponse"></span></h1>
+			</div>
+			<div class="operation">
+				<input type="text" placeholder="entrez votre nombre" id="calc1" />
+				<p>x</p>
+				<input type="text" placeholder="entrez votre nombre" id="calc2" />
+			</div>
+			<div class="button"><button>calculer</button></div>
+		</main>
+	</body>
+	<script>
+		const $resultat = document.querySelector("#reponse");
+		const $calc1 = document.querySelector("#calc1");
+		const $calc2 = document.querySelector("#calc2");
+		const $btn = document.querySelector("button");
+		function calculer($calc1, $calc2) {
+			let resultat = $calc1.value * $calc2.value;
+			$resultat.textContent = resultat;
+		}
+		$btn.addEventListener("click", () => {
+			calculer($calc1, $calc2);
+		});
+	</script>
+</html>
